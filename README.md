@@ -6,6 +6,7 @@ Fullstack engineer passionate about building great products and learning new tec
 - 📍 Praia Grande, São Paulo - Brasil
 - 🔗 [LinkedIn](https://www.linkedin.com/in/christian-gallo-b4291bb0/)
 - 🔗 [Portifólio](https://my-portifolio-sooty.vercel.app/)
+- 🔗 [Pleno skateshop](https://www.plenoskateshop.com.br/)
 
 <br>
 
